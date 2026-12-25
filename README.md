@@ -81,7 +81,6 @@ Le rapport initial contient des éléments qui mériteraient d'être approfondis
 ```text
 ebios-rm-progres/
 ├── README.md
-├── CONTRIBUTIONS.md
 ├── .gitignore
 ├── docs/
 │   ├── 01-contexte-et-perimetre.md
